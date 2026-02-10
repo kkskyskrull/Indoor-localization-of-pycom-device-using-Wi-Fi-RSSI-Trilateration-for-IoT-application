@@ -1,0 +1,597 @@
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=158.09s, speed=0.00 kph, course=nanÂ°, counter=1580, ts_client=185361, ts_server=155202,rssi1=-48
+Free Mem: 2550432
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=158.09s, speed=0.00 kph, course=nanÂ°, counter=1581, ts_client=185373, ts_server=155505,rssi1=-48
+Free Mem: 2549280
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=158.09s, speed=0.00 kph, course=nanÂ°, counter=1582, ts_client=185385, ts_server=155805,rssi1=-48
+Free Mem: 2548128
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=158.09s, speed=0.00 kph, course=nanÂ°, counter=1583, ts_client=185397, ts_server=156107,rssi1=-48
+Free Mem: 2546976
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=158.09s, speed=0.00 kph, course=nanÂ°, counter=1584, ts_client=185409, ts_server=156408,rssi1=-48
+Free Mem: 2545824
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=158.09s, speed=0.00 kph, course=nanÂ°, counter=1585, ts_client=185421, ts_server=156708,rssi1=-47
+Free Mem: 2544672
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=158.09s, speed=0.00 kph, course=nanÂ°, counter=1586, ts_client=185433, ts_server=157009,rssi1=-47
+Free Mem: 2543520
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=158.09s, speed=0.00 kph, course=nanÂ°, counter=1592, ts_client=185505, ts_server=157309,rssi1=-47
+Free Mem: 2542368
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=159.09s, speed=0.00 kph, course=nanÂ°, counter=1610, ts_client=185801, ts_server=157610,rssi1=-47
+Free Mem: 2541216
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=159.09s, speed=0.00 kph, course=nanÂ°, counter=1635, ts_client=186108, ts_server=157910,rssi1=-47
+Free Mem: 2540064
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=159.09s, speed=0.00 kph, course=nanÂ°, counter=1655, ts_client=186400, ts_server=158370,rssi1=-47
+Free Mem: 2538912
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=159.09s, speed=0.00 kph, course=nanÂ°, counter=1678, ts_client=186702, ts_server=158675,rssi1=-47
+Free Mem: 2537760
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=160.09s, speed=0.00 kph, course=nanÂ°, counter=1700, ts_client=187005, ts_server=158981,rssi1=-46
+Free Mem: 2536608
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=160.09s, speed=0.00 kph, course=nanÂ°, counter=1721, ts_client=187312, ts_server=159286,rssi1=-45
+Free Mem: 2535456
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=160.09s, speed=0.00 kph, course=nanÂ°, counter=1744, ts_client=187607, ts_server=159588,rssi1=-45
+Free Mem: 2534304
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=161.09s, speed=0.00 kph, course=nanÂ°, counter=1763, ts_client=187909, ts_server=159893,rssi1=-45
+Free Mem: 2533152
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=161.09s, speed=0.00 kph, course=nanÂ°, counter=1787, ts_client=188215, ts_server=160195,rssi1=-45
+Free Mem: 2532000
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=161.09s, speed=0.00 kph, course=nanÂ°, counter=1820, ts_client=188664, ts_server=160495,rssi1=-45
+Free Mem: 2530848
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=161.09s, speed=0.00 kph, course=nanÂ°, counter=1841, ts_client=188972, ts_server=160796,rssi1=-45
+Free Mem: 2529696
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=161.09s, speed=0.00 kph, course=nanÂ°, counter=1866, ts_client=189291, ts_server=161101,rssi1=-45
+Free Mem: 2528544
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=163.09s, speed=0.00 kph, course=nanÂ°, counter=1885, ts_client=189581, ts_server=161404,rssi1=-45
+Free Mem: 2527392
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=163.09s, speed=0.00 kph, course=nanÂ°, counter=1908, ts_client=189882, ts_server=161865,rssi1=-45
+Free Mem: 2526240
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=163.09s, speed=0.00 kph, course=nanÂ°, counter=1931, ts_client=190194, ts_server=162167,rssi1=-45
+Free Mem: 2525088
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=164.09s, speed=0.00 kph, course=nanÂ°, counter=1951, ts_client=190493, ts_server=162466,rssi1=-45
+Free Mem: 2523936
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=164.09s, speed=0.00 kph, course=nanÂ°, counter=1975, ts_client=190796, ts_server=162769,rssi1=-45
+Free Mem: 2522784
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=164.09s, speed=0.00 kph, course=nanÂ°, counter=1995, ts_client=191091, ts_server=163070,rssi1=-45
+Free Mem: 2521632
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=164.09s, speed=0.00 kph, course=nanÂ°, counter=2019, ts_client=191396, ts_server=163373,rssi1=-45
+Free Mem: 2520480
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=165.09s, speed=0.00 kph, course=nanÂ°, counter=2038, ts_client=191700, ts_server=163675,rssi1=-45
+Free Mem: 2519328
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=165.09s, speed=0.00 kph, course=nanÂ°, counter=2073, ts_client=192172, ts_server=163983,rssi1=-45
+Free Mem: 2518176
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=165.09s, speed=0.00 kph, course=nanÂ°, counter=2097, ts_client=192467, ts_server=164288,rssi1=-45
+Free Mem: 2517024
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=166.09s, speed=0.00 kph, course=nanÂ°, counter=2116, ts_client=192768, ts_server=164591,rssi1=-45
+Free Mem: 2515872
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=166.09s, speed=0.00 kph, course=nanÂ°, counter=2139, ts_client=193063, ts_server=164891,rssi1=-45
+Free Mem: 2514720
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=166.09s, speed=0.00 kph, course=nanÂ°, counter=2162, ts_client=193368, ts_server=165349,rssi1=-45
+Free Mem: 2513568
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=166.09s, speed=0.00 kph, course=nanÂ°, counter=2182, ts_client=193668, ts_server=165656,rssi1=-45
+Free Mem: 2512416
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=167.09s, speed=0.00 kph, course=nanÂ°, counter=2205, ts_client=193972, ts_server=165960,rssi1=-45
+Free Mem: 2511264
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=167.09s, speed=0.00 kph, course=nanÂ°, counter=2226, ts_client=194279, ts_server=166259,rssi1=-45
+Free Mem: 2510112
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=167.09s, speed=0.00 kph, course=nanÂ°, counter=2251, ts_client=194589, ts_server=166558,rssi1=-45
+Free Mem: 2508960
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=168.09s, speed=0.00 kph, course=nanÂ°, counter=2270, ts_client=194893, ts_server=166859,rssi1=-45
+Free Mem: 2507808
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=168.09s, speed=0.00 kph, course=nanÂ°, counter=2293, ts_client=195193, ts_server=167157,rssi1=-45
+Free Mem: 2506656
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=168.09s, speed=0.00 kph, course=nanÂ°, counter=2327, ts_client=195656, ts_server=167455,rssi1=-45
+Free Mem: 2505504
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=169.09s, speed=0.00 kph, course=nanÂ°, counter=2347, ts_client=195962, ts_server=167754,rssi1=-45
+Free Mem: 2504352
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=169.09s, speed=0.00 kph, course=nanÂ°, counter=2370, ts_client=196255, ts_server=168055,rssi1=-45
+Free Mem: 2503200
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=169.09s, speed=0.00 kph, course=nanÂ°, counter=2392, ts_client=196563, ts_server=168358,rssi1=-45
+Free Mem: 2502048
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=169.09s, speed=0.00 kph, course=nanÂ°, counter=2413, ts_client=196854, ts_server=168810,rssi1=-45
+Free Mem: 2500896
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=170.09s, speed=0.00 kph, course=nanÂ°, counter=2435, ts_client=197161, ts_server=169114,rssi1=-45
+Free Mem: 2499744
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=170.09s, speed=0.00 kph, course=nanÂ°, counter=2456, ts_client=197456, ts_server=169413,rssi1=-45
+Free Mem: 2498592
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=170.09s, speed=0.00 kph, course=nanÂ°, counter=2479, ts_client=197751, ts_server=169713,rssi1=-45
+Free Mem: 2497440
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=171.09s, speed=0.00 kph, course=nanÂ°, counter=2499, ts_client=198070, ts_server=170015,rssi1=-45
+Free Mem: 2496288
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=171.09s, speed=0.00 kph, course=nanÂ°, counter=2523, ts_client=198370, ts_server=170313,rssi1=-45
+Free Mem: 2495136
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=171.09s, speed=0.00 kph, course=nanÂ°, counter=2542, ts_client=198658, ts_server=170611,rssi1=-44
+Free Mem: 2493984
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=171.09s, speed=0.00 kph, course=nanÂ°, counter=2575, ts_client=199115, ts_server=170912,rssi1=-45
+Free Mem: 2492832
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=172.09s, speed=0.00 kph, course=nanÂ°, counter=2598, ts_client=199417, ts_server=171211,rssi1=-45
+Free Mem: 2491680
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=172.09s, speed=0.00 kph, course=nanÂ°, counter=2617, ts_client=199712, ts_server=171511,rssi1=-45
+Free Mem: 2490528
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=172.09s, speed=0.00 kph, course=nanÂ°, counter=2641, ts_client=200021, ts_server=171811,rssi1=-45
+Free Mem: 2489376
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=173.09s, speed=0.00 kph, course=nanÂ°, counter=2660, ts_client=200319, ts_server=172268,rssi1=-45
+Free Mem: 2488224
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=173.09s, speed=0.00 kph, course=nanÂ°, counter=2682, ts_client=200607, ts_server=172569,rssi1=-45
+Free Mem: 2487072
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=173.09s, speed=0.00 kph, course=nanÂ°, counter=2704, ts_client=200916, ts_server=172869,rssi1=-45
+Free Mem: 2485920
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=173.09s, speed=0.00 kph, course=nanÂ°, counter=2726, ts_client=201229, ts_server=173169,rssi1=-45
+Free Mem: 2484768
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=173.09s, speed=0.00 kph, course=nanÂ°, counter=2748, ts_client=201512, ts_server=173470,rssi1=-45
+Free Mem: 2483616
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=173.09s, speed=0.00 kph, course=nanÂ°, counter=2768, ts_client=201815, ts_server=173773,rssi1=-45
+Free Mem: 2482464
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=173.09s, speed=0.00 kph, course=nanÂ°, counter=2792, ts_client=202124, ts_server=174074,rssi1=-45
+Free Mem: 2481312
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=174.09s, speed=0.00 kph, course=nanÂ°, counter=2824, ts_client=202569, ts_server=174377,rssi1=-45
+Free Mem: 2480160
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=174.09s, speed=0.00 kph, course=nanÂ°, counter=2844, ts_client=202864, ts_server=174682,rssi1=-45
+Free Mem: 2479008
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=174.09s, speed=0.00 kph, course=nanÂ°, counter=2869, ts_client=203173, ts_server=174986,rssi1=-45
+Free Mem: 2477856
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=175.09s, speed=0.00 kph, course=nanÂ°, counter=2888, ts_client=203474, ts_server=175288,rssi1=-45
+Free Mem: 2476704
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=175.09s, speed=0.00 kph, course=nanÂ°, counter=2911, ts_client=203763, ts_server=175751,rssi1=-45
+Free Mem: 2475552
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=175.09s, speed=0.00 kph, course=nanÂ°, counter=2933, ts_client=204077, ts_server=176052,rssi1=-45
+Free Mem: 2474400
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=175.09s, speed=0.00 kph, course=nanÂ°, counter=2955, ts_client=204375, ts_server=176355,rssi1=-45
+Free Mem: 2473248
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=176.09s, speed=0.00 kph, course=nanÂ°, counter=2978, ts_client=204677, ts_server=176657,rssi1=-45
+Free Mem: 2472096
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=176.09s, speed=0.00 kph, course=nanÂ°, counter=2999, ts_client=204989, ts_server=176960,rssi1=-45
+Free Mem: 2470944
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=176.09s, speed=0.00 kph, course=nanÂ°, counter=3023, ts_client=205293, ts_server=177263,rssi1=-45
+Free Mem: 2469792
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=177.09s, speed=0.00 kph, course=nanÂ°, counter=3043, ts_client=205589, ts_server=177567,rssi1=-45
+Free Mem: 2468640
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=177.09s, speed=0.00 kph, course=nanÂ°, counter=3077, ts_client=206051, ts_server=177866,rssi1=-45
+Free Mem: 2467488
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=177.09s, speed=0.00 kph, course=nanÂ°, counter=3102, ts_client=206365, ts_server=178166,rssi1=-45
+Free Mem: 2466336
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=178.09s, speed=0.00 kph, course=nanÂ°, counter=3121, ts_client=206652, ts_server=178465,rssi1=-45
+Free Mem: 2465184
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=178.09s, speed=0.00 kph, course=nanÂ°, counter=3145, ts_client=206961, ts_server=178765,rssi1=-45
+Free Mem: 2464032
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=178.09s, speed=0.00 kph, course=nanÂ°, counter=3166, ts_client=207260, ts_server=179231,rssi1=-45
+Free Mem: 2462880
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=178.09s, speed=0.00 kph, course=nanÂ°, counter=3189, ts_client=207573, ts_server=179536,rssi1=-45
+Free Mem: 2461728
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=179.09s, speed=0.00 kph, course=nanÂ°, counter=3212, ts_client=207867, ts_server=179842,rssi1=-45
+Free Mem: 2460576
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=179.09s, speed=0.00 kph, course=nanÂ°, counter=3233, ts_client=208173, ts_server=180153,rssi1=-45
+Free Mem: 2459424
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=179.09s, speed=0.00 kph, course=nanÂ°, counter=3256, ts_client=208470, ts_server=180457,rssi1=-45
+Free Mem: 2458272
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=180.09s, speed=0.00 kph, course=nanÂ°, counter=3275, ts_client=208766, ts_server=180760,rssi1=-45
+Free Mem: 2457120
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=180.09s, speed=0.00 kph, course=nanÂ°, counter=3299, ts_client=209071, ts_server=181066,rssi1=-45
+Free Mem: 2455968
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=181.09s, speed=0.00 kph, course=nanÂ°, counter=3333, ts_client=209533, ts_server=181378,rssi1=-45
+Free Mem: 2454816
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=181.09s, speed=0.00 kph, course=nanÂ°, counter=3353, ts_client=209830, ts_server=181687,rssi1=-45
+Free Mem: 2453664
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=181.09s, speed=0.00 kph, course=nanÂ°, counter=3377, ts_client=210146, ts_server=181996,rssi1=-45
+Free Mem: 2452512
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=182.09s, speed=0.00 kph, course=nanÂ°, counter=3398, ts_client=210450, ts_server=182305,rssi1=-45
+Free Mem: 2451360
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=182.09s, speed=0.00 kph, course=nanÂ°, counter=3421, ts_client=210763, ts_server=182777,rssi1=-45
+Free Mem: 2450208
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=182.09s, speed=0.00 kph, course=nanÂ°, counter=3444, ts_client=211055, ts_server=183080,rssi1=-45
+Free Mem: 2449056
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=183.09s, speed=0.00 kph, course=nanÂ°, counter=3464, ts_client=211367, ts_server=183386,rssi1=-45
+Free Mem: 2447904
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=183.09s, speed=0.00 kph, course=nanÂ°, counter=3489, ts_client=211678, ts_server=183695,rssi1=-45
+Free Mem: 2446752
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=183.09s, speed=0.00 kph, course=nanÂ°, counter=3510, ts_client=211983, ts_server=184000,rssi1=-45
+Free Mem: 2445600
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=183.09s, speed=0.00 kph, course=nanÂ°, counter=3534, ts_client=212305, ts_server=184310,rssi1=-45
+Free Mem: 2444448
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=184.09s, speed=0.00 kph, course=nanÂ°, counter=3555, ts_client=212609, ts_server=184619,rssi1=-45
+Free Mem: 2443296
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=184.09s, speed=0.00 kph, course=nanÂ°, counter=3589, ts_client=213082, ts_server=184926,rssi1=-45
+Free Mem: 2442144
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=184.09s, speed=0.00 kph, course=nanÂ°, counter=3611, ts_client=213384, ts_server=185237,rssi1=-45
+Free Mem: 2440992
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=185.09s, speed=0.00 kph, course=nanÂ°, counter=3633, ts_client=213688, ts_server=185541,rssi1=-45
+Free Mem: 2439840
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=185.09s, speed=0.00 kph, course=nanÂ°, counter=3655, ts_client=214000, ts_server=185848,rssi1=-45
+Free Mem: 2438688
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=185.09s, speed=0.00 kph, course=nanÂ°, counter=3679, ts_client=214295, ts_server=186316,rssi1=-45
+Free Mem: 2437536
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=186.09s, speed=0.00 kph, course=nanÂ°, counter=3698, ts_client=214614, ts_server=186625,rssi1=-45
+Free Mem: 2436384
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=186.09s, speed=0.00 kph, course=nanÂ°, counter=3722, ts_client=214913, ts_server=186934,rssi1=-45
+Free Mem: 2435232
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=186.09s, speed=0.00 kph, course=nanÂ°, counter=3744, ts_client=215224, ts_server=187243,rssi1=-45
+Free Mem: 2434080
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=186.09s, speed=0.00 kph, course=nanÂ°, counter=3767, ts_client=215543, ts_server=187549,rssi1=-45
+Free Mem: 2432928
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=187.09s, speed=0.00 kph, course=nanÂ°, counter=3788, ts_client=215835, ts_server=187855,rssi1=-45
+Free Mem: 2431776
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=187.09s, speed=0.00 kph, course=nanÂ°, counter=3810, ts_client=216151, ts_server=188165,rssi1=-45
+Free Mem: 2430624
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=187.09s, speed=0.00 kph, course=nanÂ°, counter=3845, ts_client=216611, ts_server=188470,rssi1=-45
+Free Mem: 2429472
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=188.09s, speed=0.00 kph, course=nanÂ°, counter=3868, ts_client=216927, ts_server=188775,rssi1=-45
+Free Mem: 2428320
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=188.09s, speed=0.00 kph, course=nanÂ°, counter=3889, ts_client=217235, ts_server=189083,rssi1=-45
+Free Mem: 2427168
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=188.09s, speed=0.00 kph, course=nanÂ°, counter=3913, ts_client=217542, ts_server=189387,rssi1=-45
+Free Mem: 2426016
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=189.09s, speed=0.00 kph, course=nanÂ°, counter=3932, ts_client=217852, ts_server=189691,rssi1=-45
+Free Mem: 2424864
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=189.09s, speed=0.00 kph, course=nanÂ°, counter=3956, ts_client=218159, ts_server=190159,rssi1=-45
+Free Mem: 2423712
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=189.09s, speed=0.00 kph, course=nanÂ°, counter=3978, ts_client=218467, ts_server=190463,rssi1=-45
+Free Mem: 2422560
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=189.09s, speed=0.00 kph, course=nanÂ°, counter=3999, ts_client=218769, ts_server=190772,rssi1=-45
+Free Mem: 2421408
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=190.09s, speed=0.00 kph, course=nanÂ°, counter=4021, ts_client=219081, ts_server=191079,rssi1=-45
+Free Mem: 2420256
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=190.09s, speed=0.00 kph, course=nanÂ°, counter=4042, ts_client=219382, ts_server=191388,rssi1=-45
+Free Mem: 2419104
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=190.09s, speed=0.00 kph, course=nanÂ°, counter=4067, ts_client=219682, ts_server=191699,rssi1=-45
+Free Mem: 2417952
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=191.09s, speed=0.00 kph, course=nanÂ°, counter=4085, ts_client=219992, ts_server=192005,rssi1=-45
+Free Mem: 2416800
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=191.09s, speed=0.00 kph, course=nanÂ°, counter=4120, ts_client=220458, ts_server=192317,rssi1=-45
+Free Mem: 2415648
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=191.09s, speed=0.00 kph, course=nanÂ°, counter=4145, ts_client=220767, ts_server=192617,rssi1=-45
+Free Mem: 2414496
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=191.09s, speed=0.00 kph, course=nanÂ°, counter=4165, ts_client=221073, ts_server=192919,rssi1=-45
+Free Mem: 2413344
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=191.09s, speed=0.00 kph, course=nanÂ°, counter=4189, ts_client=221380, ts_server=193226,rssi1=-45
+Free Mem: 2412192
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=191.09s, speed=0.00 kph, course=nanÂ°, counter=4213, ts_client=221697, ts_server=193692,rssi1=-45
+Free Mem: 2411040
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=192.09s, speed=0.00 kph, course=nanÂ°, counter=4234, ts_client=222010, ts_server=193998,rssi1=-45
+Free Mem: 2409888
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=192.09s, speed=0.00 kph, course=nanÂ°, counter=4257, ts_client=222305, ts_server=194303,rssi1=-45
+Free Mem: 2408736
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=192.09s, speed=0.00 kph, course=nanÂ°, counter=4279, ts_client=222624, ts_server=194608,rssi1=-45
+Free Mem: 2407584
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=192.09s, speed=0.00 kph, course=nanÂ°, counter=4302, ts_client=222916, ts_server=194913,rssi1=-45
+Free Mem: 2406432
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=193.09s, speed=0.00 kph, course=nanÂ°, counter=4322, ts_client=223219, ts_server=195223,rssi1=-45
+Free Mem: 2405280
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=193.09s, speed=0.00 kph, course=nanÂ°, counter=4346, ts_client=223525, ts_server=195534,rssi1=-45
+Free Mem: 2404128
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=193.09s, speed=0.00 kph, course=nanÂ°, counter=4380, ts_client=223999, ts_server=195841,rssi1=-45
+Free Mem: 2402976
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=194.09s, speed=0.00 kph, course=nanÂ°, counter=4400, ts_client=224305, ts_server=196148,rssi1=-45
+Free Mem: 2401824
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=194.09s, speed=0.00 kph, course=nanÂ°, counter=4423, ts_client=224601, ts_server=196458,rssi1=-45
+Free Mem: 2400672
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=194.09s, speed=0.00 kph, course=nanÂ°, counter=4446, ts_client=224911, ts_server=196768,rssi1=-45
+Free Mem: 2399520
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=194.09s, speed=0.00 kph, course=nanÂ°, counter=4467, ts_client=225210, ts_server=197234,rssi1=-45
+Free Mem: 2398368
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=195.09s, speed=0.00 kph, course=nanÂ°, counter=4491, ts_client=225521, ts_server=197545,rssi1=-45
+Free Mem: 2397216
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=195.09s, speed=0.00 kph, course=nanÂ°, counter=4511, ts_client=225837, ts_server=197848,rssi1=-45
+Free Mem: 2396064
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=195.09s, speed=0.00 kph, course=nanÂ°, counter=4535, ts_client=226139, ts_server=198152,rssi1=-45
+Free Mem: 2394912
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=196.09s, speed=0.00 kph, course=nanÂ°, counter=4556, ts_client=226451, ts_server=198459,rssi1=-45
+Free Mem: 2393760
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=196.09s, speed=0.00 kph, course=nanÂ°, counter=4579, ts_client=226750, ts_server=198769,rssi1=-45
+Free Mem: 2392608
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=196.09s, speed=0.00 kph, course=nanÂ°, counter=4603, ts_client=227067, ts_server=199076,rssi1=-45
+Free Mem: 2391456
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=197.09s, speed=0.00 kph, course=nanÂ°, counter=4636, ts_client=227538, ts_server=199384,rssi1=-45
+Free Mem: 2390304
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=197.09s, speed=0.00 kph, course=nanÂ°, counter=4658, ts_client=227855, ts_server=199692,rssi1=-45
+Free Mem: 2389152
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=197.09s, speed=0.00 kph, course=nanÂ°, counter=4680, ts_client=228143, ts_server=200003,rssi1=-45
+Free Mem: 2388000
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=197.09s, speed=0.00 kph, course=nanÂ°, counter=4702, ts_client=228459, ts_server=200316,rssi1=-45
+Free Mem: 2386848
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=198.09s, speed=0.00 kph, course=nanÂ°, counter=4726, ts_client=228768, ts_server=200790,rssi1=-45
+Free Mem: 2385696
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=199.09s, speed=0.00 kph, course=nanÂ°, counter=4746, ts_client=229072, ts_server=201102,rssi1=-45
+Free Mem: 2384544
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=199.09s, speed=0.00 kph, course=nanÂ°, counter=4770, ts_client=229383, ts_server=201411,rssi1=-45
+Free Mem: 2383392
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=199.09s, speed=0.00 kph, course=nanÂ°, counter=4792, ts_client=229680, ts_server=201723,rssi1=-45
+Free Mem: 2382240
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=200.09s, speed=0.00 kph, course=nanÂ°, counter=4813, ts_client=229996, ts_server=202026,rssi1=-45
+Free Mem: 2381088
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=200.09s, speed=0.00 kph, course=nanÂ°, counter=4838, ts_client=230301, ts_server=202334,rssi1=-45
+Free Mem: 2379936
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=200.09s, speed=0.00 kph, course=nanÂ°, counter=4859, ts_client=230618, ts_server=202642,rssi1=-45
+Free Mem: 2378784
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=201.09s, speed=0.00 kph, course=nanÂ°, counter=4888, ts_client=231090, ts_server=202951,rssi1=-45
+Free Mem: 2377632
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=201.09s, speed=0.00 kph, course=nanÂ°, counter=4913, ts_client=231406, ts_server=203257,rssi1=-45
+Free Mem: 2376480
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=201.09s, speed=0.00 kph, course=nanÂ°, counter=4934, ts_client=231714, ts_server=203564,rssi1=-45
+Free Mem: 2375328
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=201.09s, speed=0.00 kph, course=nanÂ°, counter=4959, ts_client=232023, ts_server=203872,rssi1=-45
+Free Mem: 2374176
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=202.09s, speed=0.00 kph, course=nanÂ°, counter=4979, ts_client=232326, ts_server=204339,rssi1=-45
+Free Mem: 2373024
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=202.09s, speed=0.00 kph, course=nanÂ°, counter=5003, ts_client=232638, ts_server=204643,rssi1=-45
+Free Mem: 2371872
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=202.09s, speed=0.00 kph, course=nanÂ°, counter=5027, ts_client=232944, ts_server=204949,rssi1=-45
+Free Mem: 2370720
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=203.09s, speed=0.00 kph, course=nanÂ°, counter=5046, ts_client=233249, ts_server=205259,rssi1=-45
+Free Mem: 2369568
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=203.09s, speed=0.00 kph, course=nanÂ°, counter=5071, ts_client=233566, ts_server=205564,rssi1=-45
+Free Mem: 2368416
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=203.09s, speed=0.00 kph, course=nanÂ°, counter=5092, ts_client=233868, ts_server=205868,rssi1=-45
+Free Mem: 2367264
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=203.09s, speed=0.00 kph, course=nanÂ°, counter=5114, ts_client=234167, ts_server=206172,rssi1=-45
+Free Mem: 2366112
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=204.09s, speed=0.00 kph, course=nanÂ°, counter=5149, ts_client=234646, ts_server=206479,rssi1=-44
+Free Mem: 2364960
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=204.09s, speed=0.00 kph, course=nanÂ°, counter=5170, ts_client=234944, ts_server=206790,rssi1=-44
+Free Mem: 2363808
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=204.09s, speed=0.00 kph, course=nanÂ°, counter=5193, ts_client=235249, ts_server=207097,rssi1=-44
+Free Mem: 2362656
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=205.09s, speed=0.00 kph, course=nanÂ°, counter=5215, ts_client=235555, ts_server=207402,rssi1=-44
+Free Mem: 2361504
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=205.09s, speed=0.00 kph, course=nanÂ°, counter=5236, ts_client=235858, ts_server=207865,rssi1=-44
+Free Mem: 2360352
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=205.09s, speed=0.00 kph, course=nanÂ°, counter=5261, ts_client=236168, ts_server=208167,rssi1=-44
+Free Mem: 2359200
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=206.09s, speed=0.00 kph, course=nanÂ°, counter=5280, ts_client=236479, ts_server=208471,rssi1=-44
+Free Mem: 2358048
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=206.09s, speed=0.00 kph, course=nanÂ°, counter=5304, ts_client=236784, ts_server=208777,rssi1=-44
+Free Mem: 2356896
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=206.09s, speed=0.00 kph, course=nanÂ°, counter=5326, ts_client=237088, ts_server=209078,rssi1=-44
+Free Mem: 2355744
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=206.09s, speed=0.00 kph, course=nanÂ°, counter=5348, ts_client=237399, ts_server=209381,rssi1=-44
+Free Mem: 2354592
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=207.09s, speed=0.00 kph, course=nanÂ°, counter=5371, ts_client=237706, ts_server=209683,rssi1=-44
+Free Mem: 2353440
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=207.09s, speed=0.00 kph, course=nanÂ°, counter=5404, ts_client=238160, ts_server=209987,rssi1=-44
+Free Mem: 2352288
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=207.09s, speed=0.00 kph, course=nanÂ°, counter=5427, ts_client=238475, ts_server=210298,rssi1=-44
+Free Mem: 2351136
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=208.09s, speed=0.00 kph, course=nanÂ°, counter=5449, ts_client=238772, ts_server=210600,rssi1=-44
+Free Mem: 2349984
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=208.09s, speed=0.00 kph, course=nanÂ°, counter=5470, ts_client=239086, ts_server=210905,rssi1=-44
+Free Mem: 2348832
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=208.09s, speed=0.00 kph, course=nanÂ°, counter=5494, ts_client=239389, ts_server=211366,rssi1=-44
+Free Mem: 2347680
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=209.09s, speed=0.00 kph, course=nanÂ°, counter=5512, ts_client=239679, ts_server=211673,rssi1=-44
+Free Mem: 2346528
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=209.09s, speed=0.00 kph, course=nanÂ°, counter=5536, ts_client=239987, ts_server=211978,rssi1=-44
+Free Mem: 2345376
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=209.09s, speed=0.00 kph, course=nanÂ°, counter=5557, ts_client=240285, ts_server=212280,rssi1=-44
+Free Mem: 2344224
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=209.09s, speed=0.00 kph, course=nanÂ°, counter=5579, ts_client=240603, ts_server=212583,rssi1=-44
+Free Mem: 2343072
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=210.09s, speed=0.00 kph, course=nanÂ°, counter=5602, ts_client=240904, ts_server=212883,rssi1=-44
+Free Mem: 2341920
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=210.09s, speed=0.00 kph, course=nanÂ°, counter=5622, ts_client=241199, ts_server=213190,rssi1=-44
+Free Mem: 2340768
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=210.09s, speed=0.00 kph, course=nanÂ°, counter=5657, ts_client=241667, ts_server=213499,rssi1=-44
+Free Mem: 2339616
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=210.09s, speed=0.00 kph, course=nanÂ°, counter=5681, ts_client=241970, ts_server=213803,rssi1=-44
+Free Mem: 2338464
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=210.09s, speed=0.00 kph, course=nanÂ°, counter=5701, ts_client=242279, ts_server=214104,rssi1=-44
+Free Mem: 2337312
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=210.09s, speed=0.00 kph, course=nanÂ°, counter=5725, ts_client=242578, ts_server=214408,rssi1=-44
+Free Mem: 2336160
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=211.09s, speed=0.00 kph, course=nanÂ°, counter=5746, ts_client=242885, ts_server=214871,rssi1=-44
+Free Mem: 2335008
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=211.09s, speed=0.00 kph, course=nanÂ°, counter=5768, ts_client=243183, ts_server=215174,rssi1=-44
+Free Mem: 2333856
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=211.09s, speed=0.00 kph, course=nanÂ°, counter=5791, ts_client=243487, ts_server=215476,rssi1=-44
+Free Mem: 2332704
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=212.09s, speed=0.00 kph, course=nanÂ°, counter=5812, ts_client=243806, ts_server=215782,rssi1=-44
+Free Mem: 2331552
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=212.09s, speed=0.00 kph, course=nanÂ°, counter=5836, ts_client=244103, ts_server=216085,rssi1=-44
+Free Mem: 2330400
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=212.09s, speed=0.00 kph, course=nanÂ°, counter=5855, ts_client=244403, ts_server=216392,rssi1=-44
+Free Mem: 2329248
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=212.09s, speed=0.00 kph, course=nanÂ°, counter=5879, ts_client=244702, ts_server=216697,rssi1=-44
+Free Mem: 2328096
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=213.09s, speed=0.00 kph, course=nanÂ°, counter=5914, ts_client=245165, ts_server=216998,rssi1=-44
+Free Mem: 2326944
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=213.09s, speed=0.00 kph, course=nanÂ°, counter=5933, ts_client=245470, ts_server=217302,rssi1=-44
+Free Mem: 2325792
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=213.09s, speed=0.00 kph, course=nanÂ°, counter=5957, ts_client=245775, ts_server=217605,rssi1=-44
+Free Mem: 2324640
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=214.09s, speed=0.00 kph, course=nanÂ°, counter=5978, ts_client=246077, ts_server=217907,rssi1=-44
+Free Mem: 2323488
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=214.09s, speed=0.00 kph, course=nanÂ°, counter=6000, ts_client=246389, ts_server=218370,rssi1=-44
+Free Mem: 2322336
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=214.09s, speed=0.00 kph, course=nanÂ°, counter=6023, ts_client=246688, ts_server=218673,rssi1=-44
+Free Mem: 2321184
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=215.09s, speed=0.00 kph, course=nanÂ°, counter=6044, ts_client=247002, ts_server=218971,rssi1=-44
+Free Mem: 2320032
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=215.09s, speed=0.00 kph, course=nanÂ°, counter=6068, ts_client=247305, ts_server=219271,rssi1=-44
+Free Mem: 2318880
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=215.09s, speed=0.00 kph, course=nanÂ°, counter=6087, ts_client=247602, ts_server=219568,rssi1=-44
+Free Mem: 2317728
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=215.09s, speed=0.00 kph, course=nanÂ°, counter=6111, ts_client=247913, ts_server=219872,rssi1=-44
+Free Mem: 2316576
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=216.09s, speed=0.00 kph, course=nanÂ°, counter=6132, ts_client=248205, ts_server=220181,rssi1=-44
+Free Mem: 2315424
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=217.09s, speed=0.00 kph, course=nanÂ°, counter=6165, ts_client=248667, ts_server=220493,rssi1=-44
+Free Mem: 2314272
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=217.09s, speed=0.00 kph, course=nanÂ°, counter=6189, ts_client=248973, ts_server=220812,rssi1=-44
+Free Mem: 2313120
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=217.09s, speed=0.00 kph, course=nanÂ°, counter=6212, ts_client=249275, ts_server=221129,rssi1=-44
+Free Mem: 2311968
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=218.09s, speed=0.00 kph, course=nanÂ°, counter=6232, ts_client=249575, ts_server=221439,rssi1=-44
+Free Mem: 2310816
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=218.09s, speed=0.00 kph, course=nanÂ°, counter=6255, ts_client=249862, ts_server=221909,rssi1=-44
+Free Mem: 2309664
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=218.09s, speed=0.00 kph, course=nanÂ°, counter=6275, ts_client=250168, ts_server=222216,rssi1=-44
+Free Mem: 2308512
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=218.09s, speed=0.00 kph, course=nanÂ°, counter=6300, ts_client=250488, ts_server=222535,rssi1=-44
+Free Mem: 2307360
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=219.09s, speed=0.00 kph, course=nanÂ°, counter=6320, ts_client=250790, ts_server=222855,rssi1=-44
+Free Mem: 2306208
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=219.09s, speed=0.00 kph, course=nanÂ°, counter=6344, ts_client=251108, ts_server=223176,rssi1=-44
+Free Mem: 2305056
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=219.09s, speed=0.00 kph, course=nanÂ°, counter=6369, ts_client=251432, ts_server=223490,rssi1=-44
+Free Mem: 2303904
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=220.09s, speed=0.00 kph, course=nanÂ°, counter=6389, ts_client=251745, ts_server=223813,rssi1=-44
+Free Mem: 2302752
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=220.09s, speed=0.00 kph, course=nanÂ°, counter=6424, ts_client=252215, ts_server=224131,rssi1=-44
+Free Mem: 2301600
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=220.09s, speed=0.00 kph, course=nanÂ°, counter=6448, ts_client=252517, ts_server=224449,rssi1=-44
+Free Mem: 2300448
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=221.09s, speed=0.00 kph, course=nanÂ°, counter=6467, ts_client=252829, ts_server=224761,rssi1=-44
+Free Mem: 2299296
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=221.09s, speed=0.00 kph, course=nanÂ°, counter=6492, ts_client=253151, ts_server=225078,rssi1=-44
+Free Mem: 2298144
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=221.09s, speed=0.00 kph, course=nanÂ°, counter=6516, ts_client=253478, ts_server=225558,rssi1=-44
+Free Mem: 2296992
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=221.09s, speed=0.00 kph, course=nanÂ°, counter=6538, ts_client=253793, ts_server=225871,rssi1=-44
+Free Mem: 2295840
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=222.09s, speed=0.00 kph, course=nanÂ°, counter=6562, ts_client=254111, ts_server=226199,rssi1=-44
+Free Mem: 2294688
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=222.09s, speed=0.00 kph, course=nanÂ°, counter=6583, ts_client=254431, ts_server=226516,rssi1=-44
+Free Mem: 2293536
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=222.09s, speed=0.00 kph, course=nanÂ°, counter=6609, ts_client=254756, ts_server=226836,rssi1=-44
+Free Mem: 2292384
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=223.09s, speed=0.00 kph, course=nanÂ°, counter=6628, ts_client=255058, ts_server=227152,rssi1=-44
+Free Mem: 2291232
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=223.09s, speed=0.00 kph, course=nanÂ°, counter=6652, ts_client=255374, ts_server=227467,rssi1=-44
+Free Mem: 2290080
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=223.09s, speed=0.00 kph, course=nanÂ°, counter=6688, ts_client=255865, ts_server=227788,rssi1=-44
+Free Mem: 2288928
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=224.09s, speed=0.00 kph, course=nanÂ°, counter=6708, ts_client=256167, ts_server=228108,rssi1=-44
+Free Mem: 2287776
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=224.09s, speed=0.00 kph, course=nanÂ°, counter=6732, ts_client=256502, ts_server=228426,rssi1=-45
+Free Mem: 2286624
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=224.09s, speed=0.00 kph, course=nanÂ°, counter=6757, ts_client=256812, ts_server=228742,rssi1=-45
+Free Mem: 2285472
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=225.09s, speed=0.00 kph, course=nanÂ°, counter=6777, ts_client=257134, ts_server=229227,rssi1=-45
+Free Mem: 2284320
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=225.09s, speed=0.00 kph, course=nanÂ°, counter=6802, ts_client=257453, ts_server=229551,rssi1=-45
+Free Mem: 2283168
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=225.09s, speed=0.00 kph, course=nanÂ°, counter=6824, ts_client=257764, ts_server=229871,rssi1=-45
+Free Mem: 2282016
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=225.09s, speed=0.00 kph, course=nanÂ°, counter=6848, ts_client=258091, ts_server=230200,rssi1=-45
+Free Mem: 2280864
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=226.09s, speed=0.00 kph, course=nanÂ°, counter=6870, ts_client=258405, ts_server=230530,rssi1=-45
+Free Mem: 2279712
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=226.09s, speed=0.00 kph, course=nanÂ°, counter=6892, ts_client=258727, ts_server=230849,rssi1=-45
+Free Mem: 2278560
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=226.09s, speed=0.00 kph, course=nanÂ°, counter=6918, ts_client=259040, ts_server=231165,rssi1=-45
+Free Mem: 2277408
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=227.09s, speed=0.00 kph, course=nanÂ°, counter=6951, ts_client=259526, ts_server=231481,rssi1=-45
+Free Mem: 2276256
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=227.09s, speed=0.00 kph, course=nanÂ°, counter=6973, ts_client=259856, ts_server=231793,rssi1=-45
+Free Mem: 2275104
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=227.09s, speed=0.00 kph, course=nanÂ°, counter=6997, ts_client=260164, ts_server=232104,rssi1=-45
+Free Mem: 2273952
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=228.09s, speed=0.00 kph, course=nanÂ°, counter=7019, ts_client=260498, ts_server=232421,rssi1=-45
+Free Mem: 2272800
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=228.09s, speed=0.00 kph, course=nanÂ°, counter=7043, ts_client=260827, ts_server=232901,rssi1=-45
+Free Mem: 2271648
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=228.09s, speed=0.00 kph, course=nanÂ°, counter=7069, ts_client=261144, ts_server=233215,rssi1=-45
+Free Mem: 2270496
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=228.09s, speed=0.00 kph, course=nanÂ°, counter=7089, ts_client=261466, ts_server=233532,rssi1=-45
+Free Mem: 2269344
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=228.09s, speed=0.00 kph, course=nanÂ°, counter=7114, ts_client=261787, ts_server=233837,rssi1=-45
+Free Mem: 2268192
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=228.09s, speed=0.00 kph, course=nanÂ°, counter=7136, ts_client=262089, ts_server=234154,rssi1=-45
+Free Mem: 2267040
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=228.09s, speed=0.00 kph, course=nanÂ°, counter=7158, ts_client=262398, ts_server=234474,rssi1=-45
+Free Mem: 2265888
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=229.09s, speed=0.00 kph, course=nanÂ°, counter=7183, ts_client=262725, ts_server=234795,rssi1=-44
+Free Mem: 2264736
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=229.09s, speed=0.00 kph, course=nanÂ°, counter=7217, ts_client=263198, ts_server=235111,rssi1=-44
+Free Mem: 2263584
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=230.09s, speed=0.00 kph, course=nanÂ°, counter=7238, ts_client=263512, ts_server=235436,rssi1=-44
+Free Mem: 2262432
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=230.09s, speed=0.00 kph, course=nanÂ°, counter=7264, ts_client=263840, ts_server=235752,rssi1=-44
+Free Mem: 2261280
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=230.09s, speed=0.00 kph, course=nanÂ°, counter=7284, ts_client=264140, ts_server=236068,rssi1=-44
+Free Mem: 2260128
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=230.09s, speed=0.00 kph, course=nanÂ°, counter=7308, ts_client=264450, ts_server=236546,rssi1=-44
+Free Mem: 2258976
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=231.09s, speed=0.00 kph, course=nanÂ°, counter=7332, ts_client=264774, ts_server=236864,rssi1=-44
+Free Mem: 2257824
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=231.09s, speed=0.00 kph, course=nanÂ°, counter=7354, ts_client=265098, ts_server=237181,rssi1=-44
+Free Mem: 2256672
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=231.09s, speed=0.00 kph, course=nanÂ°, counter=7379, ts_client=265411, ts_server=237500,rssi1=-44
+Free Mem: 2255520
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=231.09s, speed=0.00 kph, course=nanÂ°, counter=7400, ts_client=265732, ts_server=237817,rssi1=-44
+Free Mem: 2254368
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=231.09s, speed=0.00 kph, course=nanÂ°, counter=7424, ts_client=266052, ts_server=238128,rssi1=-44
+Free Mem: 2253216
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=233.09s, speed=0.00 kph, course=nanÂ°, counter=7447, ts_client=266374, ts_server=238443,rssi1=-44
+Free Mem: 2252064
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=233.09s, speed=0.00 kph, course=nanÂ°, counter=7483, ts_client=266854, ts_server=238752,rssi1=-44
+Free Mem: 2250912
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=233.09s, speed=0.00 kph, course=nanÂ°, counter=7505, ts_client=267163, ts_server=239060,rssi1=-44
+Free Mem: 2249760
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=234.09s, speed=0.00 kph, course=nanÂ°, counter=7528, ts_client=267478, ts_server=239370,rssi1=-44
+Free Mem: 2248608
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=234.09s, speed=0.00 kph, course=nanÂ°, counter=7550, ts_client=267797, ts_server=239694,rssi1=-44
+Free Mem: 2247456
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=234.09s, speed=0.00 kph, course=nanÂ°, counter=7575, ts_client=268115, ts_server=240167,rssi1=-45
+Free Mem: 2246304
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=235.09s, speed=0.00 kph, course=nanÂ°, counter=7596, ts_client=268428, ts_server=240483,rssi1=-45
+Free Mem: 2245152
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=235.09s, speed=0.00 kph, course=nanÂ°, counter=7619, ts_client=268741, ts_server=240800,rssi1=-45
+Free Mem: 2244000
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=235.09s, speed=0.00 kph, course=nanÂ°, counter=7643, ts_client=269053, ts_server=241113,rssi1=-45
+Free Mem: 2242848
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=236.09s, speed=0.00 kph, course=nanÂ°, counter=7662, ts_client=269357, ts_server=241439,rssi1=-45
+Free Mem: 2241696
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=236.09s, speed=0.00 kph, course=nanÂ°, counter=7688, ts_client=269669, ts_server=241756,rssi1=-45
+Free Mem: 2240544
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=236.09s, speed=0.00 kph, course=nanÂ°, counter=7710, ts_client=269996, ts_server=242074,rssi1=-45
+Free Mem: 2239392
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=237.09s, speed=0.00 kph, course=nanÂ°, counter=7743, ts_client=270466, ts_server=242394,rssi1=-45
+Free Mem: 2238240
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=237.09s, speed=0.00 kph, course=nanÂ°, counter=7768, ts_client=270781, ts_server=242713,rssi1=-45
+Free Mem: 2237088
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=237.09s, speed=0.00 kph, course=nanÂ°, counter=7791, ts_client=271099, ts_server=243030,rssi1=-45
+Free Mem: 2235936
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=237.09s, speed=0.00 kph, course=nanÂ°, counter=7812, ts_client=271405, ts_server=243358,rssi1=-45
+Free Mem: 2234784
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=238.09s, speed=0.00 kph, course=nanÂ°, counter=7837, ts_client=271741, ts_server=243680,rssi1=-45
+Free Mem: 2233632
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=238.09s, speed=0.00 kph, course=nanÂ°, counter=7857, ts_client=272056, ts_server=244166,rssi1=-45
+Free Mem: 2232480
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=238.09s, speed=0.00 kph, course=nanÂ°, counter=7883, ts_client=272382, ts_server=244481,rssi1=-45
+Free Mem: 2231328
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=239.09s, speed=0.00 kph, course=nanÂ°, counter=7904, ts_client=272698, ts_server=244810,rssi1=-45
+Free Mem: 2230176
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=239.09s, speed=0.00 kph, course=nanÂ°, counter=7928, ts_client=273019, ts_server=245131,rssi1=-45
+Free Mem: 2229024
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=239.09s, speed=0.00 kph, course=nanÂ°, counter=7952, ts_client=273330, ts_server=245464,rssi1=-45
+Free Mem: 2227872
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=240.09s, speed=0.00 kph, course=nanÂ°, counter=7973, ts_client=273660, ts_server=245795,rssi1=-45
+Free Mem: 2226720
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=240.09s, speed=0.00 kph, course=nanÂ°, counter=7998, ts_client=273975, ts_server=246115,rssi1=-45
+Free Mem: 2225568
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=240.09s, speed=0.00 kph, course=nanÂ°, counter=8035, ts_client=274473, ts_server=246443,rssi1=-45
+Free Mem: 2224416
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=241.09s, speed=0.00 kph, course=nanÂ°, counter=8054, ts_client=274782, ts_server=246766,rssi1=-45
+Free Mem: 2223264
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=241.09s, speed=0.00 kph, course=nanÂ°, counter=8079, ts_client=275103, ts_server=247089,rssi1=-45
+Free Mem: 2222112
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=241.09s, speed=0.00 kph, course=nanÂ°, counter=8104, ts_client=275432, ts_server=247409,rssi1=-45
+Free Mem: 2220960
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=241.09s, speed=0.00 kph, course=nanÂ°, counter=8126, ts_client=275763, ts_server=247896,rssi1=-45
+Free Mem: 2219808
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=241.09s, speed=0.00 kph, course=nanÂ°, counter=8152, ts_client=276100, ts_server=248219,rssi1=-45
+Free Mem: 2218656
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=241.09s, speed=0.00 kph, course=nanÂ°, counter=8173, ts_client=276409, ts_server=248547,rssi1=-45
+Free Mem: 2217504
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=241.09s, speed=0.00 kph, course=nanÂ°, counter=8198, ts_client=276745, ts_server=248879,rssi1=-45
+Free Mem: 2216352
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=242.09s, speed=0.00 kph, course=nanÂ°, counter=8222, ts_client=277064, ts_server=249194,rssi1=-45
+Free Mem: 2215200
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=242.09s, speed=0.00 kph, course=nanÂ°, counter=8243, ts_client=277388, ts_server=249514,rssi1=-45
+Free Mem: 2214048
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=242.09s, speed=0.00 kph, course=nanÂ°, counter=8269, ts_client=277708, ts_server=249834,rssi1=-45
+Free Mem: 2212896
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=243.09s, speed=0.00 kph, course=nanÂ°, counter=8304, ts_client=278194, ts_server=250152,rssi1=-45
+Free Mem: 2211744
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=243.09s, speed=0.00 kph, course=nanÂ°, counter=8326, ts_client=278524, ts_server=250474,rssi1=-45
+Free Mem: 2210592
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=243.09s, speed=0.00 kph, course=nanÂ°, counter=8351, ts_client=278855, ts_server=250790,rssi1=-45
+Free Mem: 2209440
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=244.09s, speed=0.00 kph, course=nanÂ°, counter=8375, ts_client=279173, ts_server=251111,rssi1=-44
+Free Mem: 2208288
+From ('192.168.4.2', 49153): lat=0.000000, lon=0.000000, alt=nan m, hdop=nan, gps_time=244.09s, speed=0.00 kph, course=nanÂ°, counter=8396, ts_client=279496, ts_server=251581,rssi1=-44

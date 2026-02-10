@@ -1,0 +1,14 @@
+from network import WLAN
+import time
+
+# Correct: set SSID and auth during object creation
+wlan = WLAN(mode=WLAN.AP, ssid='Pygate_AP(2)', channel=6)
+
+print("AP started with SSID:", ap.ssid())
+print("AP IP:", ap.ifconfig())
+
+# while True:
+#     stations = ap.status("stations")  # list of (MAC, RSSI) tuples
+#     for mac, rssi in stations:
+#         print("Client:", mac, "RSSI:", rssi, "dBm")
+#     time.sleep(2)
